@@ -10,6 +10,7 @@ for i in range(len(vetor)):
 vetor.append(6)
 print("Vetor após adicionar um elemento:")
 for i in range(len(vetor)):
+    print(f"vetor[{i}] = {vetor[i]}")
 
 
 # PARA VT

@@ -6,12 +6,12 @@ int main(){
 
     //FOR
     for(int i = 0; i <5; i++){
-        printf("%d ", numeros[1]);
+        printf("%d ", numeros[i]);
     }
     printf("\n");
 
     //FOREACH
-    for(int num ; numeros[1]){
+    for(int num : numeros){
         printf("%d ", num);
     }
     printf("\n");

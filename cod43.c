@@ -10,9 +10,9 @@ int main(){
 
     // ACESSAR ELEMENTOS DA MATRIZ
     printf("Elementos da matriz:\n");
-    for(int i = 0, i < 3; i++){ // FOR PARA PERCORRER AS LINHAS
-        for(int j = 0; j < 3; j++){ // FOR PARA PERCORRER AS COLUNAS
-            printf("Matriz[%d][%d] = %d\n", i, j, matriz[lin][col]);
+    for(int lin = 0; lin < 3; lin++){ // FOR PARA PERCORRER AS LINHAS
+        for(int col = 0; col < 3; col++){ // FOR PARA PERCORRER AS COLUNAS
+            printf("Matriz[%d][%d] = %d\n", lin, col, matriz[lin][col]);
         }
     }
     return 0;

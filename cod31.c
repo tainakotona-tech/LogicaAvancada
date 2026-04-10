@@ -19,6 +19,6 @@ int main() {
     int quantidade = sizeof(notas) / sizeof(notas[0]);
 
     float media = calcular_media(notas, quantidade);
-    printf("A média das notas é: ", %.2f\n, media);
+    printf("A média das notas é: %.2f\n", media);
     return 0;
 }
