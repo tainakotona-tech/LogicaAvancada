@@ -1,0 +1,3 @@
+// CALCULAR MEDIA E EXIBIR, ALEM DA MEDIA
+// MAIOR E MENOR NOTA
+#include <stdio.h>
